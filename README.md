@@ -1,54 +1,68 @@
 # Gerenciador de Usuários
 
-Projeto desenvolvido em Java durante meus estudos de Programação Orientada a Objetos e Backend.
+Aplicação de gerenciamento de usuários desenvolvida em Java, com foco na aplicação de conceitos de Programação Orientada a Objetos, manipulação de coleções e tratamento de exceções.
 
 ## Sobre o projeto
 
-O Gerenciador de Usuários é uma aplicação simples de console que permite realizar operações básicas de gerenciamento de usuários, utilizando conceitos fundamentais da programação orientada a objetos.
+O Gerenciador de Usuários é uma aplicação executada via terminal que permite realizar operações básicas de gerenciamento de usuários, oferecendo funcionalidades de cadastro, consulta, listagem e remoção.
+
+O projeto foi desenvolvido com o objetivo de consolidar conceitos fundamentais da linguagem Java e boas práticas de organização e estruturação de código.
 
 ## Funcionalidades
 
-- Cadastrar usuários.
-- Listar usuários cadastrados.
-- Buscar usuários pelo e-mail.
-- Remover usuários.
-- Validar dados durante o cadastro.
-- Tratar exceções para situações inválidas.
+- **Cadastro de usuários:** criação de usuários com suas respectivas informações.
+- **Listagem:** exibição dos usuários cadastrados.
+- **Busca por e-mail:** localização de usuários por meio do endereço de e-mail.
+- **Remoção:** exclusão de usuários cadastrados.
+- **Validação de dados:** verificação das informações fornecidas durante o cadastro.
+- **Tratamento de exceções:** identificação e tratamento de situações inválidas durante a execução.
 
-## Tecnologias e conceitos utilizados
+## Tecnologias e conceitos
 
 - **Java**
 - Programação Orientada a Objetos (POO).
-- Classes, objetos, construtores e encapsulamento.
-- ArrayList para armazenamento dos usuários.
-- Tratamento de exceções.
+- Classes, objetos e construtores.
+- Encapsulamento e modificadores de acesso.
+- Collections: `ArrayList`.
+- Estruturas de repetição e condicionais.
+- Tratamento de exceções (`try-catch`).
+- Exceções personalizadas.
 - Validação de dados.
 
 ## Estrutura do projeto
 
 ```text
-gerenciamento_usuarios/
-├── GerenciadorUsuarios.java
-├── Main.java
-└── Usuario.java
+gerenciador-usuarios-java/
+│
+├── gerenciamento_usuarios/
+│   ├── GerenciadorUsuarios.java
+│   ├── Main.java
+│   └── Usuario.java
+│
+└── README.md
 ```
 
 ## Como executar
 
-1. Certifique-se de ter o JDK instalado.
-2. Abra o terminal na pasta do projeto.
-3. Compile os arquivos:
+### Pré-requisitos
+
+- JDK instalado.
+- Terminal ou ambiente de desenvolvimento Java, como IntelliJ IDEA ou VS Code.
+
+### Compilação
+
+Na pasta raiz do projeto, execute:
 
 ```bash
-javac *.java
+javac gerenciamento_usuarios/*.java
 ```
 
-4. Execute a aplicação:
+### Execução
 
 ```bash
-java Main
+java gerenciamento_usuarios.Main
 ```
 
-## Objetivo
+## Objetivo de aprendizagem
 
-Consolidar conhecimentos em Java, orientação a objetos, coleções e tratamento de exceções, desenvolvendo uma aplicação prática.
+Este projeto foi desenvolvido como parte dos meus estudos em Backend com Java, com o objetivo de consolidar conhecimentos em Programação Orientada a Objetos, manipulação de coleções, validação de dados e tratamento de exceções.
